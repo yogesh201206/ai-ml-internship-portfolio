@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv_cv/
+bot_env/
+venv/
+env/
+.env
+*.joblib
+outputs/
+*.log
+.DS_Store
